@@ -1,0 +1,16 @@
+---
+title: "COVAP"
+---
+
+::: {.fig-side}
+![](../images/COVAP-e1578607519967.jpg){fig-alt="Angstrom Covap deposition system"}
+:::
+
+
+The [Angstrom Covap](https://angstromengineering.com/products/covap/) PVD platform offers a compact, robust solution for many process applications. Deposition sources are isolated to reduce thermal effects and cross contamination.
+
+Integrated into a dedicated MBraun drybox, the COVAP produces repeatable, high quality PVD thin films of elemental materials, compounds, and alloys.
+
+Four sources are available for sequential or co-deposition recipes, with deposition rates calibrated by in-situ quartz crystal microbalances (QCMs).
+
+The tool can accommodate substrate sizes of up to 100 mm in diameter.

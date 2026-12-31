@@ -1,0 +1,16 @@
+---
+title: "AFM"
+---
+
+::: {.fig-side}
+![](../images/AFM-operating-principle-cropped.png){fig-alt="Diagram of the AFM operating principle"}
+:::
+
+
+The Dimension 3100 Scanning Probe Microscope (SPM/AFM) is in the wetlab adjacent to the cleanroom and produces high-resolution, three-dimensional images of nanoscale surface features. It can produce sub-nanometer topographical data for up to a 50 μm-square area.
+
+## Operating principle
+
+The image is acquired by scanning a sharp tip over the sample surface. The tip is part of a flexible cantilever, and a laser is bounced off the top of the tip to monitor its movements. Voltages applied to the X and Y electrodes on a piezoelectric control system are used to produce a precise raster scan.
+
+More: [Wikipedia, Atomic force microscopy](https://en.wikipedia.org/wiki/Atomic_force_microscopy)

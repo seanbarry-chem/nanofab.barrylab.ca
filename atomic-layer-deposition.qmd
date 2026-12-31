@@ -1,0 +1,24 @@
+---
+title: "ALD"
+---
+
+::: {.fig-side}
+![](images/picosun_tool.jpg){fig-alt="Picosun ALD tool"}
+:::
+
+
+Atomic Layer Deposition (ALD) is a thin film technique for depositing Ångström level thicknesses of a variety of materials ([here is an excellent, open-source review](https://www.sciencedirect.com/science/article/pii/S1369702114001436)). We have three industrial tools, all Picosun reactors. One is a thermal tool equipped with a high-temperature precursor source, one is a similar thermal tool with a very large chamber, and one is a plasma tool equipped with a total of twelve possible precursor sources including three heated bubblers, an ozone source, and four different plasma sources.
+
+## Thermal tools
+
+These [tools](tools/thermal-ald.qmd) are generally used for oxides and metals. The smaller tool has a PicoSolid booster source, letting us use precursors that require heating, and has Peltier-cooled sources for trimethyl aluminum, water, diethyl zinc, etc. The larger tool has room for bigger substrates. [Ask us](contact.qmd) about the largest size each tool can take.
+
+## Plasma tool
+
+Our [plasma tool](tools/pe-ald.qmd) is equipped with several precursor lines, including two PicoSolid boosters and one PicoHot source. There is an ozone source, and plasma sources currently include O~2~, N~2~ and H~2~. We can accommodate novel chemistry in both the thermal bubblers and on the plasma line.
+
+## Cost
+
+Runs cost $100 + $100/hr on each tool. See [Rates](rates.qmd).
+
+If you require exotic precursors, or are curious about a discount for multiple runs, these can be incorporated into your quote. If you are not providing substrates, those costs can be included as well.

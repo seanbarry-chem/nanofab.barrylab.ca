@@ -1,0 +1,12 @@
+---
+title: "TGA"
+---
+
+::: {.fig-side}
+![](../images/TGA-image.jpg){fig-alt="Thermogravimetric analyser"}
+:::
+
+
+We routinely use the TGA (and [DSC](dsc.qmd)) to assess volatility and thermal stability of samples. Each experiment requires as little as 10 mg. Many tests are available but the most commonly used are ramps, isotherms, and "stress tests". From this data we can calculate vapour pressures, identify thermal decomposition, and qualitatively assess purity.
+
+More: [Wikipedia, Thermogravimetric analysis](https://en.wikipedia.org/wiki/Thermogravimetric_analysis)

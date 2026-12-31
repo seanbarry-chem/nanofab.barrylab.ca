@@ -1,0 +1,12 @@
+---
+title: "SEM/TEM"
+---
+
+::: {.fig-side}
+![](../images/10000A-film1.jpg){fig-alt="Electron micrograph of a film"}
+:::
+
+
+The NanoFab enjoys easy access to the [Carleton Nano Imaging Facility (NIF)](https://nif.carleton.ca/), and characterization of samples can be incorporated into projects without requiring any additional effort on your part.
+
+The NIF is home to two state-of-the-art electron microscopes: a Tescan VegaII XMU SEM and an FEI Tecnai G2 TEM. Each has EDX capability. Please see the NIF website for more details.

@@ -1,0 +1,16 @@
+---
+title: "Rates"
+---
+
+::: {.table-wrap}
+| Service | External rate | Internal rate |
+|---|---|---|
+| **Atomic layer deposition (ALD)** | $100 + $100/hr | $50 + $50/hr |
+| **Thermogravimetric analysis (TGA) and differential scanning calorimetry (DSC)**, raw data only | $150 per experiment (ramp, isotherm, etc.) | $75 per experiment |
+| **Atomic force microscopy (AFM)**, raw data | $100 + $100/hr | $50 + $50/hr |
+| **COVAP (physical vapour deposition)** | $100 + $100/hr | $50 + $50/hr |
+| **Consulting and analysis** for TGA, DSC and AFM | $100/hr | $50/hr |
+:::
+
+- Deposition times for ALD and COVAP will vary with process and desired thickness.
+- ALD precursors and substrates, and COVAP source materials, can incur additional cost. [Contact us](contact.qmd) for details.

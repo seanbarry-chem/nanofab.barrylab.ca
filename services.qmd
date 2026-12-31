@@ -1,0 +1,17 @@
+---
+title: "Services"
+---
+
+::: {.fig-side}
+![](images/plasma.jpg){fig-alt="Plasma source"}
+:::
+
+
+The NanoFab has several tools and services that we employ in a for-fee fashion:
+
+- **Micro-fabrication**: the [Carleton University Microfabrication Facility](https://carleton.ca/doe/microfabrication-facility/) can be used by outside users. Training and extended use are available. See [access for external users](https://carleton.ca/doe/access-for-external-users/).
+- **[Thermal characterization](thermal-testing.qmd)**: thermal characterization of precursor compounds is almost always done in a thermogravimetric analyser. Our system (TA Q500 TGA) is housed in an inert atmosphere glove box and can be used to determine several aspects of a precursor's thermal behaviour.
+- **[Atomic layer deposition (ALD)](atomic-layer-deposition.qmd)**: we have Picosun reactors for thermal processes, and an advanced tool for thermal, ozone, and plasma processes.
+- **[Consultation](consultation.qmd)**: generally, data interpretation and sample shipping are included in for-fee costs, but if you need further help (e.g., defining a process, inventing a precursor), then we can help.
+
+See [Rates](rates.qmd) for pricing.

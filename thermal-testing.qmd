@@ -1,0 +1,19 @@
+---
+title: "Thermal Testing"
+---
+
+::: {.fig-side}
+![](images/tga500_beauty.jpg){fig-alt="TA Instruments Q500 thermogravimetric analyser"}
+:::
+
+
+We have two tools that can provide a variety of thermal testing: the [TGA](tools/tga.qmd) and the [DSC](tools/dsc.qmd).
+
+The most straightforward thermal testing occurs on our TA Instruments Q500 Thermogravimetric Analyser. This TGA is housed in an inert atmosphere MBraun drybox. Using as little as 10 mg, we can determine:
+
+- Thermal stability
+- Volatilization and residual mass
+- Vapour pressure and mass transport curves
+- Thermal stressability
+
+At a minimum, we can simply run the sample and send you the data. More in-depth analysis is of course available upon request.

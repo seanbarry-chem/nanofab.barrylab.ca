@@ -1,0 +1,47 @@
+---
+title: "Publications"
+---
+
+Selected published works that have benefitted from the NanoFab's resources.
+
+## 2023
+
+Lomax, J. T.; Goodwin, E.; Gordon, P. G.; McGuiness, C.; De Campo, F.; Barry, S. T.; Ragogna, P. J. Plasma-Enhanced Molecular Layer Deposition of Phosphane–Ene Polymer Films. *Chem. Mater.* **2023**. [10.1021/acs.chemmater.2c03036](https://doi.org/10.1021/acs.chemmater.2c03036) · [preprint](https://doi.org/10.26434/chemrxiv-2022-20mll)
+
+## 2022
+
+Land, M. A.; Bačić, G.; Robertson, K. N.; Barry, S. T. Thermal Stability and Decomposition Pathways in Volatile Molybdenum(VI) Bis-Imides. *Inorg. Chem.* **2022**, *61*, 4980–4994. [10.1021/acs.inorgchem.1c03817](https://doi.org/10.1021/acs.inorgchem.1c03817) · [preprint](https://doi.org/10.26434/chemrxiv-2021-pgfm8)
+
+Varga, A. C.; Barry, S. T. Modified 3D-Printed Architectures: Effects of Coating by Alumina on ABS. *J. Vac. Sci. Technol. A* **2022**, *40*, 022407. [10.1116/6.0001595](https://doi.org/10.1116/6.0001595)
+
+## 2021
+
+Zanders, D.; Boysen, N.; Land, M. A.; Obenlüneschloß, J.; Masuda, J. D.; Mallick, B.; Barry, S. T.; Devi, A. Co(II) Amide, Pyrrolate, and Aminopyridinate Complexes: Assessment of their Manifold Structural Chemistry and Thermal Properties. *Eur. J. Inorg. Chem.* **2021**, 5119–5136. [10.1002/ejic.202100851](https://doi.org/10.1002/ejic.202100851) · [preprint](https://doi.org/10.33774/chemrxiv-2021-xf2d1)
+
+Griffiths, M. B. E.; Dubrawski, Z. S.; Gordon, P. G.; Junige, M.; Barry, S. T. Thermal Ranges and Figures of Merit for Gold-Containing Precursors For ALD. *J. Vac. Sci. Technol. A* **2021**, *39*, 022401. [10.1116/6.0000707](https://doi.org/10.1116/6.0000707) · [preprint](https://doi.org/10.26434/chemrxiv.13077386.v1)
+
+## 2020 and earlier
+
+Van Daele, M.; Griffiths, M. B. E.; Minjauw, M. M.; Barry, S. T.; Detavernier, C.; Dendooven, J. Reaction Mechanism of the Me~3~AuPMe~3~-H~2~ Plasma-Enhanced ALD Process. *Phys. Chem. Chem. Phys.* **2020**, *22*, 11903–11914. [10.1039/C9CP06855D](https://doi.org/10.1039/C9CP06855D)
+
+Hashemi, F. S. M.; Grillo, F.; Ravikumar, V. R.; Benz, D.; Shekhar, A.; Griffiths, M. B. E.; Barry, S. T.; van Ommen, J. R. Thermal Atomic Layer Deposition of Gold Nanoparticles: Controlled Growth and Size Selection for Photocatalysis. *Nanoscale* **2020**, *12*, 9005–9013. [10.1039/D0NR01092H](https://doi.org/10.1039/D0NR01092H) · [preprint](https://doi.org/10.26434/chemrxiv.10262912.v1)
+
+(Invited) Gordon, P. G.; Bačić, G.; Lopinski, G. P.; Barry, S. T. Workfunction of Al-Doped ZnO films deposited by atomic layer deposition. *J. Mater. Res.* **2019**, 1–6. [10.1557/jmr.2019.334](https://doi.org/10.1557/jmr.2019.334) · [preprint](https://doi.org/10.26434/chemrxiv.5850003.v1)
+
+Van Daele, M.; Griffiths, M. B. E.; Raza, A.; Minjauw, M. M.; Solano, E.; Feng, J.-Y.; Ramachandran, R. K.; Clemmen, S.; Baets, R.; Barry, S. T.; Detavernier, C.; Dendooven, J. Plasma-Enhanced Atomic Layer Deposition of Nanostructured Gold Near Room Temperature. *ACS Appl. Mater. Interfaces* **2019**, *11*, 37229–37238. [10.1021/acsami.9b10848](https://doi.org/10.1021/acsami.9b10848)
+
+Guay, J.-M.; Lesina, A. C.; Killaire, G.; Gordon, P. G.; Hahn, C.; Barry, S. T.; Ramunno, L.; Berini, P.; Weck, A. Laser-written colours on silver: optical effect of alumina coating. *Nanophotonics* **2019**, *8*, 807–822. [10.1515/nanoph-2018-0202](https://doi.org/10.1515/nanoph-2018-0202) · [preprint](https://doi.org/10.26434/chemrxiv.7364696.v1)
+
+Guay, J.-M.; Killaire, G.; Gordon, P. G.; Barry, S. T.; Berini, P.; Weck, A. Passivation of plasmonic colors on bulk silver by atomic layer deposition of aluminum oxide. *Langmuir* **2018**, *34*, 4998–5010. [10.1021/acs.langmuir.8b00210](https://doi.org/10.1021/acs.langmuir.8b00210)
+
+Guay, J.-M.; Calà Lesina, A.; Gordon, P. G.; Baxter, J.; Barry, S. T.; Ramunno, L.; Berini, P.; Weck, A. Plasmonic Coloring of Noble Metals Rendered by Picosecond Laser Exposure. *Proc. SPIE* **2017**, 10094. [10.1117/12.2252302](https://doi.org/10.1117/12.2252302)
+
+Griffiths, M. B. E.; Pallister, P. J.; Mandia, D. J.; Barry, S. T. Atomic Layer Deposition of Gold Metal. *Chem. Mater.* **2016**, *28*, 44–46. [10.1021/acs.chemmater.5b04562](https://doi.org/10.1021/acs.chemmater.5b04562)
+
+Mandia, D. J.; Zhou, W.; Ward, M. J.; Joress, H.; Sims, J. J.; Giorgi, J. B.; Albert, J.; Barry, S. T. The Effect of ALD-grown Al~2~O~3~ on the Refractive Index Sensitivity of CVD Gold-Coated Optical Fiber Sensors. *Nanotechnology* **2015**, *26*, 434002, 1–12. [10.1088/0957-4484/26/43/434002](https://doi.org/10.1088/0957-4484/26/43/434002)
+
+Mandia, D. J.; Zhou, W.; Wells, A.; Albert, J.; Barry, S. T. Metallic Nanocoatings on Optical Fibers as a Sensor Platform. *ECS Trans.* **2015**, *69*, 171–179. [10.1149/06907.0171ecst](https://doi.org/10.1149/06907.0171ecst)
+
+Griffiths, M. B. E.; Koponen, S. E.; Mandia, D. J.; McLeod, J. F.; Coyle, J. P.; Sims, J. J.; Giorgi, J. B.; Sirianni, E. R.; Yap, G. P. A.; Barry, S. T. Surfactant Directed Growth of Gold Metal Nanoplates by Chemical Vapor Deposition. *Chem. Mater.* **2015**, *27*, 6116–6124. [10.1021/acs.chemmater.5b02712](https://doi.org/10.1021/acs.chemmater.5b02712)
+
+Pallister, P. J.; Buttera, S. C.; Barry, S. T. Self-seeding gallium oxide nanowire growth by pulsed chemical vapour deposition. *Phys. Status Solidi A* **2015**, *212*, 1514–1518. [10.1002/pssa.201532275](https://doi.org/10.1002/pssa.201532275)

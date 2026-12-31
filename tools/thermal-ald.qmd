@@ -1,0 +1,29 @@
+---
+title: "Thermal ALD"
+---
+
+::: {.fig-side}
+![](../images/Thermal-ALD-cycle.png){fig-alt="Diagram of a thermal ALD cycle"}
+:::
+
+
+We have two thermal [Picosun](https://picosun.appliedmaterials.com/us/en/semiconductor/solutions-and-software/solutions-and-applications/products/applied-picosun-r-200-standard-ald.html) tools.
+
+**Typical substrate size and type**
+
+- wafers from 50 mm in diameter, or similarly thin substrates ([ask us](../contact.qmd) about the largest size)
+- spacious chamber for 3D objects
+
+**Processing temperature**
+
+- 50–450 °C
+
+**Turnkey processes**
+
+- Al~2~O~3~, TiO~2~, ZnO, AZO, laminate combinations
+- many other processes accessible upon request
+
+**Precursors**
+
+- liquid, solid, gas
+- up to 3 sources

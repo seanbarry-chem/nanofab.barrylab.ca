@@ -1,0 +1,23 @@
+---
+title: "CU Nanofab"
+home: true
+---
+
+**Facility for Nanoscience, Surfaces and Sensor Interfaces**
+
+This laboratory is a joint effort between the [Faculty of Science](https://science.carleton.ca/) and the [Faculty of Engineering and Design](https://carleton.ca/engineering-design/). We design and fabricate a variety of organic and inorganic surfaces with specific materials, nanofeatures, or other characteristics. Our laboratory works in collaboration with several industrial and academic partners, as well as providing for-fee fabrication services and consultation.
+
+We are closely integrated with the [Carleton University MicroFabrication Facility](https://carleton.ca/doe/microfabrication-facility/) and so have access to a full CMOS fabrication line, including lithography.
+
+## Tools and services
+
+- Chemical synthesis
+- [Thermal characterization](thermal-testing.qmd)
+- Film characterization ([EDX](tools/sem-tem.qmd) and [AFM](tools/afm.qmd))
+- Thin film deposition
+    - Chemical vapour deposition (CVD)
+    - [Atomic layer deposition (ALD)](atomic-layer-deposition.qmd)
+    - [Physical vapour deposition (COVAP)](tools/covap.qmd)
+- Nearby access to collaborative resources, including spectroscopic ellipsometry, TEM, BET
+
+[See the rates](rates.qmd) or [get in touch](contact.qmd).

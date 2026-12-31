@@ -1,0 +1,23 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME
+    - brand
+    - assets/site.css
+
+website:
+  title: "CU Nanofab"
+  site-url: https://nanofab.barrylab.ca
+  search: false
+  page-navigation: false
+
+lang: en
+root: ""
+
+format:
+  html:
+    template: assets/template.html
+    theme: none
+    minimal: true
+    toc: false

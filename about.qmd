@@ -1,0 +1,16 @@
+---
+title: "The Facility"
+---
+
+::: {.fig-side}
+![](images/2015-10-09-13.36.32.jpg){fig-alt="The R200 ALD tool in the cleanroom"}
+:::
+
+
+Carleton University's NanoFab (formerly the Facility for Nanoscience, Surfaces, and Sensor Interfaces) is a nanofabrication facility located in the MintoCASE building on the Carleton University campus. MC5033 houses the cleanroom, and the wetlab for sample preparation and characterization is adjacent in room MC5041B.
+
+Our mandate is to work in collaboration with academia and industrial partners for collaborative research and development projects as well as for-fee manufacturing, characterization, and consulting services.
+
+Jointly funded initially by the [CFI](https://www.innovation.ca/) and [ORF](https://www.ontario.ca/page/ontario-research-fund) with 20% contributions from various industries and tool manufacturers, the facility features a 600 ft², ISO 6–7 (class 1,000–10,000) clean-room facility housing a variety of nanoscale fabrication and characterization [tools and instruments](tools/index.qmd).
+
+The NanoFab enjoys a close relationship with the [Carleton University Microfabrication Facility](https://carleton.ca/doe/microfabrication-facility/), and thus has access to full CMOS fabrication, including plasma and thermal CVD.

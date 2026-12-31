@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>$if(home)$CU Nanofab$else$$pagetitle$ | CU Nanofab$endif$</title>
+<meta name="description" content="$if(description)$$description$$else$CU Nanofab: nanofabrication, thin film deposition and thermal characterization at Carleton University.$endif$">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="$root$brand/favicon-32.png" sizes="32x32">
+<link rel="icon" href="$root$brand/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="$root$brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400;0,700;1,400&family=Roboto+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="$root$brand/barrylab.css">
+<link rel="stylesheet" href="$root$assets/site.css">
+</head>
+<body>
+<header class="bl-logo"><a href="https://barrylab.ca"><img src="$root$brand/wordmark-light.svg" width="494" height="71" alt="Barry Lab"></a></header>
+<div class="bl-page">
+<nav class="bl-menu" aria-label="CU Nanofab">
+<ul>
+<li class="top"><a class="name" href="$root$index.html">CU Nanofab</a></li>
+<li class="top"><a class="name" href="$root$about.html">The Facility</a></li>
+<li class="top"><a class="name" href="$root$tools/index.html">Tools</a><details><summary class="plus" aria-label="Pages in Tools"></summary><ul class="in">
+<li><a href="$root$tools/pe-ald.html">PE-ALD</a></li>
+<li><a href="$root$tools/thermal-ald.html">Thermal ALD</a></li>
+<li><a href="$root$tools/covap.html">COVAP</a></li>
+<li><a href="$root$tools/tga.html">TGA</a></li>
+<li><a href="$root$tools/dsc.html">DSC</a></li>
+<li><a href="$root$tools/afm.html">AFM</a></li>
+<li><a href="$root$tools/sem-tem.html">SEM/TEM</a></li>
+</ul></details></li>
+<li class="top"><a class="name" href="$root$services.html">Services</a><details><summary class="plus" aria-label="Pages in Services"></summary><ul class="in">
+<li><a href="$root$atomic-layer-deposition.html">Atomic layer deposition</a></li>
+<li><a href="$root$thermal-testing.html">Thermal testing</a></li>
+<li><a href="$root$consultation.html">Consultation</a></li>
+</ul></details></li>
+<li class="top"><a class="name" href="$root$rates.html">Rates</a></li>
+<li class="top"><a class="name" href="$root$publications.html">Publications</a></li>
+<li class="top"><a class="name" href="$root$contact.html">Contact</a></li>
+</ul>
+</nav>
+<main class="bl-text">
+$if(home)$
+<h1 class="site-logo"><img src="brand/nanofab-logo.svg" width="1913" height="323" alt="Carleton University Nanofab"></h1>
+$else$
+<h1>$title$</h1>
+$endif$
+$body$
+</main>
+<footer class="bl-foot"><p>© 2026 CU Nanofab | <a href="https://barrylab.ca">Barry Lab</a> | <a href="https://carleton.ca/">Carleton University</a></p></footer>
+</div>
+<script>
+// Mark the current page in the menu, and open its section.
+const here = p => p.replace(/index\.html$$/, '').replace(/\.html$$/, '');
+for (const a of document.querySelectorAll('.bl-menu a')) if (here(a.pathname) === here(location.pathname)) {
+  a.setAttribute('aria-current', 'page');
+  const d = a.closest('details') || a.parentElement.querySelector('details');
+  if (d) d.open = true;
+}
+</script>
+</body>
+</html>

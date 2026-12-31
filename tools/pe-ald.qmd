@@ -1,0 +1,32 @@
+---
+title: "PE-ALD"
+---
+
+::: {.fig-side}
+![](../images/plasma-window.png){fig-alt="Plasma seen through the tool window"}
+:::
+
+
+Our [Picosun R200 Advanced](https://picosun.appliedmaterials.com/us/en/semiconductor/solutions-and-software/solutions-and-applications/products/applied-picosun-r-200-advanced-ald.html) PE-ALD tool is the workhorse of the lab.
+
+**Typical substrate size and type**
+
+- 50–200 mm diameter wafers or similarly thin substrates
+- spacious chamber for 3D objects
+- adapter for deposition on optical fibers
+
+**Processing temperature**
+
+- 50–450 °C
+
+**Turnkey processes**
+
+- Al~2~O~3~, TiO~2~, ZnO, AZO, Au metal, Cu metal, laminate combinations
+- many other processes accessible upon request
+
+**Precursors**
+
+- liquid, solid, gas, ozone, plasma
+- up to 12 sources with 7 separate inlets
+
+![R200 in the cleanroom, with the drybox-integrated COVAP in the background](../images/2015-10-09-13.36.32.jpg){width=320}

@@ -1,0 +1,17 @@
+---
+title: "Tools"
+---
+
+::: {.table-wrap}
+| Tool | What it does |
+|---|---|
+| [PE-ALD](pe-ald.qmd) | Plasma-enhanced ALD on a Picosun R200 Advanced |
+| [Thermal ALD](thermal-ald.qmd) | Two thermal Picosun tools |
+| [COVAP](covap.qmd) | Physical vapour deposition in a drybox |
+| [TGA](tga.qmd) | Volatility and thermal stability |
+| [DSC](dsc.qmd) | Phase changes and decomposition |
+| [AFM](afm.qmd) | Nanoscale surface imaging |
+| [SEM/TEM](sem-tem.qmd) | Through the Nano Imaging Facility |
+:::
+
+See [Services](../services.qmd) and [Rates](../rates.qmd) for using them.
