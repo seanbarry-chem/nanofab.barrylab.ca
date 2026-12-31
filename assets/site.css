@@ -1,7 +1,9 @@
 /* Nanofab additions to the shared brand/barrylab.css */
-.bl-logo a{display:inline-block}
+/* The header carries the nanofab logo here, in place of the Barry Lab wordmark */
+.bl-logo{padding-block:21px}
+.bl-logo a{display:inline-block;margin-left:-4px}
+.bl-logo img{width:314px}
 .bl-text h1{font-size:34px}
-.bl-text .site-logo img{display:block;width:520px;max-width:100%;height:auto}
 .bl-menu a[aria-current]{background:var(--grey-10)}
 .bl-menu .in a[aria-current]{padding:0 6px;margin-left:-6px;text-decoration:none}
 .bl-text ul,.bl-text ol{padding-left:1.2em}

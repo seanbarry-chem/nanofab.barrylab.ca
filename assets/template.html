@@ -15,7 +15,7 @@
 <link rel="stylesheet" href="$root$assets/site.css">
 </head>
 <body>
-<header class="bl-logo"><a href="https://barrylab.ca"><img src="$root$brand/wordmark-light.svg" width="494" height="71" alt="Barry Lab"></a></header>
+<header class="bl-logo"><a href="$root$index.html"><img src="$root$brand/nanofab-logo.svg" width="1913" height="323" alt="Carleton University Nanofab"></a></header>
 <div class="bl-page">
 <nav class="bl-menu" aria-label="CU Nanofab">
 <ul>
@@ -38,14 +38,11 @@
 <li class="top"><a class="name" href="$root$rates.html">Rates</a></li>
 <li class="top"><a class="name" href="$root$publications.html">Publications</a></li>
 <li class="top"><a class="name" href="$root$contact.html">Contact</a></li>
+<li class="top"><a class="name" href="https://barrylab.ca">Barry Lab</a></li>
 </ul>
 </nav>
 <main class="bl-text">
-$if(home)$
-<h1 class="site-logo"><img src="brand/nanofab-logo.svg" width="1913" height="323" alt="Carleton University Nanofab"></h1>
-$else$
 <h1>$title$</h1>
-$endif$
 $body$
 </main>
 <footer class="bl-foot"><p>© 2026 CU Nanofab | <a href="https://barrylab.ca">Barry Lab</a> | <a href="https://carleton.ca/">Carleton University</a></p></footer>
@@ -53,7 +50,7 @@ $body$
 <script>
 // Mark the current page in the menu, and open its section.
 const here = p => p.replace(/index\.html$$/, '').replace(/\.html$$/, '');
-for (const a of document.querySelectorAll('.bl-menu a')) if (here(a.pathname) === here(location.pathname)) {
+for (const a of document.querySelectorAll('.bl-menu a')) if (a.host === location.host && here(a.pathname) === here(location.pathname)) {
   a.setAttribute('aria-current', 'page');
   const d = a.closest('details') || a.parentElement.querySelector('details');
   if (d) d.open = true;
