@@ -6,7 +6,7 @@ title: "Contact"
 | Person | Office | 613-520-2600 |
 |-----------------------|---------|---------|
 | **[Dr. Peter Gordon](https://group.barrylab.ca/people/peter-gordon.html)**, Administrator<br>[peter_gordon@carleton.ca](mailto:peter_gordon@carleton.ca) | 414 Steacie | ext. 7561 |
-| **[Prof. Seán Barry](https://group.barrylab.ca/people/sean-barry.html)**, Director<br>[sean_barry@carleton.ca](mailto:sean_barry@carleton.ca) | Steacie Building | ext. 2244 |
+| **[Prof. Seán Barry](https://group.barrylab.ca/people/sean-barry.html)**, Director<br>[sean_barry@carleton.ca](mailto:sean_barry@carleton.ca) | Steacie Building | |
 | **Prof. Steven McGarry**<br>[smcgarry@doe.carleton.ca](mailto:smcgarry@doe.carleton.ca) | 5158 MacKenzie | ext. 6699 |
 | **Prof. Jacques Albert**<br>[jacques_albert@doe.carleton.ca](mailto:jacques_albert@doe.carleton.ca) | 7068 Minto | ext. 5578 |
 :::
